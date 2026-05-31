@@ -1,0 +1,12 @@
+{
+  "role": "Retail Associate",
+  "thresholds": {
+    "knowledge": 4,
+    "pacing": 5
+  },
+  "remediationMapping": {
+    "knowledge": "Product Knowledge Training",
+    "pacing": "Customer Interaction Training",
+    "filler_usage": "Communication Skills Training"
+  }
+}

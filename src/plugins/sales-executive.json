@@ -1,0 +1,12 @@
+{
+  "role": "Sales Executive",
+  "thresholds": {
+    "knowledge": 6,
+    "pacing": 7
+  },
+  "remediationMapping": {
+    "knowledge": "Sales Product Training",
+    "pacing": "Sales Pitch Practice",
+    "filler_usage": "Confidence Building Program"
+  }
+}

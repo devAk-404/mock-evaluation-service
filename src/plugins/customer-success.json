@@ -1,0 +1,12 @@
+{
+  "role": "Customer Success",
+  "thresholds": {
+    "knowledge": 5,
+    "pacing": 6
+  },
+  "remediationMapping": {
+    "knowledge": "Knowledge Practice",
+    "pacing": "Pacing Practice",
+    "filler_usage": "Communication Clarity Practice"
+  }
+}
